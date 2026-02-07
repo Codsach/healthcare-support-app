@@ -30,7 +30,7 @@ This app can help NGOs:
 - Organize support requests before human follow-up
 
 ## Live Demo
-healthcare
+https://nimble-sprite-989b86.netlify.app/
 
 ## Author
 Sachin R
