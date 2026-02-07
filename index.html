@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Healthcare Support Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Healthcare Support Assistant</h1>
+    <p class="subtitle">Helping patients and volunteers with quick support</p>
+
+    <form id="supportForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+
+      <select id="issue" required>
+        <option value="">Select Issue Type</option>
+        <option value="medical">Medical Query</option>
+        <option value="appointment">Appointment Help</option>
+        <option value="volunteer">Volunteer Registration</option>
+        <option value="other">Other</option>
+      </select>
+
+      <textarea id="message" placeholder="Describe your concern..." required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div id="aiResponse" class="response hidden">
+      <h3>AI Support Response</h3>
+      <p id="responseText"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
